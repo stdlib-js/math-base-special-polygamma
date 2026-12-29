@@ -47,6 +47,7 @@
     "@stdlib/constants-float64-ln-two": "^0.2.3",
     "@stdlib/constants-float64-max": "^0.2.3",
     "@stdlib/constants-float64-max-ln": "^0.2.3",
+    "@stdlib/constants-float64-nan": "^0.2.3",
     "@stdlib/constants-float64-ninf": "^0.2.3",
     "@stdlib/constants-float64-pi": "^0.2.3",
     "@stdlib/constants-float64-pinf": "^0.2.3",
